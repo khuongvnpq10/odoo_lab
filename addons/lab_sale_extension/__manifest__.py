@@ -4,7 +4,7 @@
     'summary': 'Add an internal project code to sales orders',
     'license': 'LGPL-3',
     'depends': ['sale_management'],
-    'data': [],
+    'data': ['views/sale_order_views.xml'],
     'application': False,
     'installable': True,
 }
