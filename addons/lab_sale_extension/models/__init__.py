@@ -1,1 +1,1 @@
-# Model extensions go here
+from . import sale_order
